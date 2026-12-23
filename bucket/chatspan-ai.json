@@ -1,5 +1,5 @@
 {
-    "version": "0.1.0b2.devb2f2d7e",
+    "version": "0.1.0b6",
     "description": "Chat app for any OpenAI-compatible model that keeps long chats going without forgetting (beta).",
     "homepage": "https://chatspanai.com/",
     "license": {
@@ -9,8 +9,8 @@
     "notes": "License is PolyForm Strict 1.0.0 (source-available, noncommercial, unmodified use only). Chats and settings live in %LOCALAPPDATA%\\ChatSpanAI.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/shifulegend/chatspan-ai/releases/download/0.1.0b2.devb2f2d7e/ChatSpan-AI-Setup.exe",
-            "hash": "7bb09eaa287a07c43f0271a1eb7d0cf2ba50e1a98789b951525f7d8dc70975af"
+            "url": "https://github.com/shifulegend/chatspan-ai/releases/download/v0.1.0b6/ChatSpan-AI-Setup.exe",
+            "hash": "53cd1191be719dacad7d7ccc68cf53cc1fb511d2d506e208ac1fedf4ee0c1ccc"
         }
     },
     "innosetup": true,
@@ -22,16 +22,16 @@
     ],
     "checkver": {
         "github": "https://github.com/shifulegend/chatspan-ai",
-        "regex": "tag/([\\w.]+)"
+        "regex": "tag/v([\\w.]+)"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/shifulegend/chatspan-ai/releases/download/$version/ChatSpan-AI-Setup.exe"
+                "url": "https://github.com/shifulegend/chatspan-ai/releases/download/v$version/ChatSpan-AI-Setup.exe"
             }
         },
         "hash": {
-            "url": "https://github.com/shifulegend/chatspan-ai/releases/download/$version/SHA256SUMS.txt",
+            "url": "https://github.com/shifulegend/chatspan-ai/releases/download/v$version/SHA256SUMS.txt",
             "regex": "$sha256\\s+ChatSpan-AI-Setup\\.exe"
         }
     }
